@@ -61,9 +61,18 @@ These are project recommendations, not industry benchmarks.
 
 ## The Pipeline at a Glance
 
-![End-to-end project pipeline](docs/images/project_outline.gif)
+[docs/images/project_outline.gif]
 
-*From public Play Store reviews to a launch playbook: collect, clean, store, analyse, visualise, report.*
+Each card in the animation represents one stage of the workflow, moving left to right from raw public reviews to stakeholder-ready outputs:
+
+| Stage | Tool(s) Shown in GIF | What It Was Used For |
+| :---: | --- | --- |
+| **1. Collect** | **Google Play API** (`google-play-scraper`) | Pulled 2,500 newest public South African reviews (500 per anonymised cohort, A to E), added polite request delays to avoid rate limiting, and hashed reviewer IDs for privacy before saving the raw CSV. |
+| **2. Clean & Explore** | **Python & Jupyter** (`pandas`, `numpy`) | Removed duplicate records, standardised column names and timestamps, checked missing values and star-rating distributions, and structured the workflow across five reproducible notebooks (`01` to `05`). |
+| **3. Store & Query** | **MySQL & SQLAlchemy** (`PyMySQL`, `python-dotenv`) | Designed a normalised four-table relational schema (`bank_metadata`, `bank_reviews`, `sentiment_analysis`, `friction_categories`), loaded records idempotently using `.env` credentials, verified zero orphan rows, and ran SQL rollups. |
+| **4. Analyse & Validate** | **VADER, Stats & NMF** (`vaderSentiment`, `numpy`, `pandas`) | Scored review-text polarity with VADER, flagged 164 candidate rating-text disagreements, tagged four friction categories, tested cohort differences via Kruskal-Wallis permutation tests and 95% bootstrap/Wilson CIs, and uncovered complaint themes using TF-IDF + NMF. |
+| **5. Visualise** | **Matplotlib & Plotly** | Built static publication charts from SQL rollups (`docs/images/`, including the fixed categorical `YYYY-MM` trend chart and 95% CI benchmarks) alongside interactive hoverable charts for the web dashboard. |
+| **6. Deliver** | **Streamlit, PDF & PPTX** (`streamlit`, `python-pptx`, HTML/PDF) | Published the live four-tab interactive dashboard on Streamlit Community Cloud and generated the single-page Business Problem Brief, six-section Findings Report, and seven-slide executive deck. |
 
 ---
 
