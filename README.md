@@ -182,7 +182,7 @@ Topic labels are analyst interpretations of high-weight terms, not manually veri
 ![Bank Friction Heatmap](docs/images/11-bank-friction-heatmap.png)
 
 **Monthly sentiment trend**
-![Monthly Sentiment Trend](docs/images/12-monthly-sentiment-trend_2.png)
+![Monthly Sentiment Trend](docs/images/12-monthly-sentiment-trend.png)
 
 **Statistical benchmarks and confidence intervals**
 ![Statistical Benchmarks and Monthly Volume](docs/images/13-statistical-benchmarks-ci.png)
