@@ -1,0 +1,30 @@
+# Data collection and processing
+google-play-scraper
+pandas
+numpy
+
+# Database and environment configuration
+SQLAlchemy
+PyMySQL
+python-dotenv
+
+# Sentiment analysis
+vaderSentiment
+
+# Visualization
+matplotlib
+Pillow
+plotly
+
+# Interactive dashboard (local or Streamlit Community Cloud)
+streamlit
+
+# Notebook execution
+jupyter
+
+# Stakeholder deck generation (src/build_presentation.py)
+python-pptx
+
+# Optional PDF rendering backend for src/build_pdfs.py
+# (Microsoft Edge headless is used automatically on Windows if omitted)
+# weasyprint
