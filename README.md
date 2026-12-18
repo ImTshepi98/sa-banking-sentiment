@@ -61,7 +61,9 @@ These are project recommendations, not industry benchmarks.
 
 ## The Pipeline at a Glance
 
-[docs/images/project_outline.gif](docs/images/project_outline.gif)
+<p align="center">
+  <img src="docs/images/project_outline.gif" alt="End-to-end project pipeline" width="100%">
+</p>
 
 Each card in the animation represents one stage of the workflow, moving left to right from raw public reviews to stakeholder-ready outputs:
 
