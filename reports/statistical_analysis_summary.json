@@ -1,0 +1,244 @@
+{
+  "dataset_rows": 2500,
+  "total_candidate_mismatches": 164,
+  "kruskal_wallis_score": {
+    "H": 47.498,
+    "perm_p_value": 0.0002,
+    "n_perm": 5000
+  },
+  "kruskal_wallis_vader": {
+    "H": 48.593,
+    "perm_p_value": 0.0002,
+    "n_perm": 5000
+  },
+  "bank_statistics": [
+    {
+      "bank_label": "Bank A",
+      "n": 500,
+      "mean_score": 4.222,
+      "score_ci95": [
+        4.094,
+        4.344
+      ],
+      "mean_vader": 0.3739,
+      "vader_ci95": [
+        0.3373,
+        0.4086
+      ],
+      "mismatch_count": 26,
+      "mismatch_rate_pct": 5.2,
+      "mismatch_ci95_pct": [
+        3.57,
+        7.51
+      ]
+    },
+    {
+      "bank_label": "Bank B",
+      "n": 500,
+      "mean_score": 4.084,
+      "score_ci95": [
+        3.95,
+        4.218
+      ],
+      "mean_vader": 0.3189,
+      "vader_ci95": [
+        0.2835,
+        0.3533
+      ],
+      "mismatch_count": 25,
+      "mismatch_rate_pct": 5.0,
+      "mismatch_ci95_pct": [
+        3.41,
+        7.28
+      ]
+    },
+    {
+      "bank_label": "Bank C",
+      "n": 500,
+      "mean_score": 4.014,
+      "score_ci95": [
+        3.87,
+        4.146
+      ],
+      "mean_vader": 0.3362,
+      "vader_ci95": [
+        0.3024,
+        0.3695
+      ],
+      "mismatch_count": 42,
+      "mismatch_rate_pct": 8.4,
+      "mismatch_ci95_pct": [
+        6.27,
+        11.16
+      ]
+    },
+    {
+      "bank_label": "Bank D",
+      "n": 500,
+      "mean_score": 3.55,
+      "score_ci95": [
+        3.392,
+        3.706
+      ],
+      "mean_vader": 0.201,
+      "vader_ci95": [
+        0.1607,
+        0.2409
+      ],
+      "mismatch_count": 35,
+      "mismatch_rate_pct": 7.0,
+      "mismatch_ci95_pct": [
+        5.08,
+        9.58
+      ]
+    },
+    {
+      "bank_label": "Bank E",
+      "n": 500,
+      "mean_score": 4.134,
+      "score_ci95": [
+        4.0,
+        4.262
+      ],
+      "mean_vader": 0.3556,
+      "vader_ci95": [
+        0.32,
+        0.3908
+      ],
+      "mismatch_count": 36,
+      "mismatch_rate_pct": 7.2,
+      "mismatch_ci95_pct": [
+        5.25,
+        9.81
+      ]
+    }
+  ],
+  "monthly_spike_diagnostics": [
+    {
+      "month": "2026-09",
+      "total_reviews": 87,
+      "low_star_reviews": 41,
+      "low_star_share_pct": 47.13,
+      "avg_score": 3.161,
+      "avg_vader": 0.135,
+      "bank_mix": {
+        "Bank D": 87
+      }
+    },
+    {
+      "month": "2026-10",
+      "total_reviews": 219,
+      "low_star_reviews": 64,
+      "low_star_share_pct": 29.22,
+      "avg_score": 3.708,
+      "avg_vader": 0.243,
+      "bank_mix": {
+        "Bank C": 8,
+        "Bank D": 211
+      }
+    },
+    {
+      "month": "2026-11",
+      "total_reviews": 1184,
+      "low_star_reviews": 237,
+      "low_star_share_pct": 20.02,
+      "avg_score": 4.072,
+      "avg_vader": 0.333,
+      "bank_mix": {
+        "Bank A": 113,
+        "Bank B": 234,
+        "Bank C": 323,
+        "Bank D": 151,
+        "Bank E": 363
+      }
+    },
+    {
+      "month": "2026-12",
+      "total_reviews": 1010,
+      "low_star_reviews": 212,
+      "low_star_share_pct": 20.99,
+      "avg_score": 4.053,
+      "avg_vader": 0.33,
+      "bank_mix": {
+        "Bank A": 387,
+        "Bank B": 266,
+        "Bank C": 169,
+        "Bank D": 51,
+        "Bank E": 137
+      }
+    }
+  ],
+  "nmf_topics_low_star": [
+    {
+      "topic_id": 1,
+      "doc_count": 106,
+      "top_terms": [
+        "download",
+        "phone",
+        "capitec",
+        "struggling",
+        "compatible",
+        "cannot",
+        "play",
+        "slow"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "doc_count": 201,
+      "top_terms": [
+        "work",
+        "doesn",
+        "working",
+        "login",
+        "money",
+        "don",
+        "know",
+        "install"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "doc_count": 46,
+      "top_terms": [
+        "open",
+        "doesn",
+        "account",
+        "don",
+        "takes",
+        "long",
+        "today",
+        "forever"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "doc_count": 113,
+      "top_terms": [
+        "log",
+        "cannot",
+        "branch",
+        "account",
+        "don",
+        "access",
+        "difficult",
+        "says"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "doc_count": 42,
+      "top_terms": [
+        "update",
+        "must",
+        "let",
+        "month",
+        "issues",
+        "updating",
+        "nedbank",
+        "opening"
+      ]
+    }
+  ],
+  "low_star_docs_modeled": 508
+}
