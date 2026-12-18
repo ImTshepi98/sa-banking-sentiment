@@ -7,15 +7,19 @@ An end-to-end analysis of 2,500 public Google Play reviews across five anonymise
 
 ---
 
-## The Business Problem
+## The Story: A New Bank Walks Into the Market
 
-A hypothetical **challenger bank** is preparing to enter the South African market. Before launch, it needs answers to three questions:
+Imagine a new competitor, call it **Nova Bank**, a digital-first challenger preparing to launch in South Africa. Its founders have funding, a strong brand and a talented engineering team. What they don't have is a customer base, and in banking, the app *is* the branch.
 
-1. What do customers value in a mobile banking app?
-2. Which product failures cause the most dissatisfaction?
-3. What quality standards should the bank set before launch?
+Before spending a rand on development, the product lead asks three questions:
 
-This project answers them by analysing **2,500 Google Play reviews** (500 per cohort, Banks A to E), combining star ratings, VADER sentiment, SQL analysis, statistical testing and topic modelling.
+1. **What do customers already love** about the mobile banking apps they use today?
+2. **Where do those apps fail them**, badly enough to leave a one-star review?
+3. **What quality bar must Nova meet** on launch day so it doesn't repeat those failures?
+
+There is no internal data to answer this, because Nova has no customers yet. But thousands of customers of existing banks have already written down exactly what works and what doesn't, publicly, on the Google Play Store.
+
+**This project turns those reviews into a launch playbook.** It collects **2,500 reviews** (500 for each of five anonymised banks, A to E), then combines star ratings, VADER sentiment, SQL analysis, statistical testing and topic modelling to show Nova where the competition is strong, where it is weak, and what targets to set before going live.
 
 ---
 
@@ -52,6 +56,14 @@ These are project recommendations, not industry benchmarks.
 | Notification management | Granular notification preferences, promo frequency limits | Opt-out rate < 10%; promo spam complaints < 2% | Bank B's negative notification sentiment (-0.62) |
 
 > **Data scope:** Banks A to E are anonymised analytical cohorts, not confirmed representations of specific brands. Public Google Play reviews give directional product-quality signals only. They do not represent market share, revenue share or every active customer.
+
+---
+
+## The Pipeline at a Glance
+
+![End-to-end project pipeline](docs/images/project_outline.gif)
+
+*From public Play Store reviews to a launch playbook: collect, clean, store, analyse, visualise, report.*
 
 ---
 
@@ -167,6 +179,55 @@ Topic labels are analyst interpretations of high-weight terms, not manually veri
 ---
 
 ## How It Was Built
+
+### How the data was collected from the Google Play Store
+
+Reviews were pulled with [`google-play-scraper`](https://github.com/JoMingyu/google-play-scraper), a Python library that reads the same public review data shown on an app's Play Store page. It needs no API key or login.
+
+> **Note:** this is an unofficial library, not Google's official Play Developer API. The official API only returns reviews for apps you own, which rules it out for competitor research. Because the library depends on Play Store page structure, it can break if Google changes it. Check the Play Store terms of service before using scraped data beyond personal or educational analysis.
+
+**How it works, step by step**
+
+1. **Pick the apps.** Each bank is identified by its Play Store package ID (for example `com.example.bank`). The README anonymises them as Banks A to E.
+2. **Request reviews, newest first.** The `reviews()` function takes the app ID plus language, country and sort order, and returns a batch of reviews and a `continuation_token`.
+3. **Paginate.** Passing the token back returns the next batch, repeated until 500 reviews are collected for that bank.
+4. **Pause between requests.** A short delay between calls avoids hammering Google's servers and reduces the risk of being rate-limited.
+5. **Protect privacy.** Reviewer identifiers are hashed before saving, so the dataset can't be traced back to individual people.
+6. **Save the raw file.** Everything is written to `data/raw/sa_banks_reviews_raw.csv`, untouched, so cleaning is reproducible.
+
+**Simplified example of the collection loop**
+
+```python
+import time
+from google_play_scraper import reviews, Sort
+
+def collect_reviews(app_id, target=500, batch=200):
+    collected, token = [], None
+    while len(collected) < target:
+        batch_data, token = reviews(
+            app_id,
+            lang="en",
+            country="za",            # South African Play Store
+            sort=Sort.NEWEST,        # most recent reviews first
+            count=min(batch, target - len(collected)),
+            continuation_token=token,
+        )
+        collected.extend(batch_data)
+        if token is None:            # no more reviews available
+            break
+        time.sleep(2)                # polite delay between requests
+    return collected
+```
+
+*This is an illustrative sketch. See `notebooks/01_data_collection.ipynb` for the actual implementation.*
+
+**What each review contains**
+
+The library typically returns the review text, star rating (1 to 5), timestamp, thumbs-up count, app version and any developer reply. This project uses the text, rating and timestamp for analysis.
+
+**Why "newest 500 per bank" matters**
+
+Taking a fixed number of the most recent reviews makes the cohorts equal in size (a fair comparison), but apps with more review activity reach 500 reviews over a shorter time window than quieter apps. This uneven calendar coverage is partly why September and October are dominated by Bank D in the monthly trends, and why raw monthly counts shouldn't be compared without looking at cohort mix.
 
 ### Technology stack
 
@@ -313,6 +374,8 @@ sa-banking-sentiment/
 │       └── vader_validation_sample_200.csv
 ├── docs/
 │   └── images/
+│       ├── project_outline.gif
+│       └── ... (chart images)
 ├── notebooks/
 │   ├── 01_data_collection.ipynb
 │   ├── 02_cleaning_and_eda.ipynb
