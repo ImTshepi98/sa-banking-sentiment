@@ -1,0 +1,190 @@
+{
+  "dataset_rows": 100000,
+  "banks": 5,
+  "overall_mean_score": 4.0707,
+  "overall_mean_vader": 0.3415,
+  "overall_low_star_count": 20132,
+  "overall_low_star_share_pct": 20.13,
+  "total_candidate_mismatches": 6522,
+  "overall_mismatch_rate_pct": 6.52,
+  "date_min": "2020-11-12",
+  "date_max": "2026-12-22",
+  "overlap_start_month": "2024-06",
+  "overlap_end_month": "2026-12",
+  "overlap_total_rows": 69991,
+  "kruskal_wallis_score": {
+    "H": 4620.18,
+    "df": 4,
+    "p_value": 0.0
+  },
+  "kruskal_wallis_vader": {
+    "H": 2952.5,
+    "df": 4,
+    "p_value": 0.0
+  },
+  "bank_statistics": [
+    {
+      "bank_label": "Bank A",
+      "n": 20000,
+      "mean_score": 4.3296,
+      "score_ci95": [
+        4.3112,
+        4.3486
+      ],
+      "mean_vader": 0.4044,
+      "vader_ci95": [
+        0.399,
+        0.4098
+      ],
+      "low_star_count": 2728,
+      "low_star_share_pct": 13.64,
+      "mismatch_count": 964,
+      "mismatch_rate_pct": 4.82,
+      "mismatch_ci95_pct": [
+        4.53,
+        5.13
+      ],
+      "min_date": "2023-10-23",
+      "max_date": "2026-12-22"
+    },
+    {
+      "bank_label": "Bank B",
+      "n": 20000,
+      "mean_score": 3.8407,
+      "score_ci95": [
+        3.8178,
+        3.8645
+      ],
+      "mean_vader": 0.2803,
+      "vader_ci95": [
+        0.2746,
+        0.2861
+      ],
+      "low_star_count": 5253,
+      "low_star_share_pct": 26.27,
+      "mismatch_count": 1608,
+      "mismatch_rate_pct": 8.04,
+      "mismatch_ci95_pct": [
+        7.67,
+        8.42
+      ],
+      "min_date": "2024-06-10",
+      "max_date": "2026-12-22"
+    },
+    {
+      "bank_label": "Bank C",
+      "n": 20000,
+      "mean_score": 3.7853,
+      "score_ci95": [
+        3.7628,
+        3.807
+      ],
+      "mean_vader": 0.2857,
+      "vader_ci95": [
+        0.2793,
+        0.2919
+      ],
+      "low_star_count": 5371,
+      "low_star_share_pct": 26.86,
+      "mismatch_count": 1615,
+      "mismatch_rate_pct": 8.07,
+      "mismatch_ci95_pct": [
+        7.71,
+        8.46
+      ],
+      "min_date": "2021-11-05",
+      "max_date": "2026-12-22"
+    },
+    {
+      "bank_label": "Bank D",
+      "n": 20000,
+      "mean_score": 3.773,
+      "score_ci95": [
+        3.7502,
+        3.7968
+      ],
+      "mean_vader": 0.2841,
+      "vader_ci95": [
+        0.2779,
+        0.2903
+      ],
+      "low_star_count": 5486,
+      "low_star_share_pct": 27.43,
+      "mismatch_count": 1594,
+      "mismatch_rate_pct": 7.97,
+      "mismatch_ci95_pct": [
+        7.6,
+        8.35
+      ],
+      "min_date": "2020-11-12",
+      "max_date": "2026-12-21"
+    },
+    {
+      "bank_label": "Bank E",
+      "n": 20000,
+      "mean_score": 4.6249,
+      "score_ci95": [
+        4.6118,
+        4.6384
+      ],
+      "mean_vader": 0.4533,
+      "vader_ci95": [
+        0.4488,
+        0.458
+      ],
+      "low_star_count": 1294,
+      "low_star_share_pct": 6.47,
+      "mismatch_count": 741,
+      "mismatch_rate_pct": 3.71,
+      "mismatch_ci95_pct": [
+        3.45,
+        3.98
+      ],
+      "min_date": "2024-03-08",
+      "max_date": "2026-12-22"
+    }
+  ],
+  "overlap_bank_statistics": [
+    {
+      "bank_label": "Bank A",
+      "n": 15576,
+      "mean_score": 4.326,
+      "mean_vader": 0.4005,
+      "low_star_share_pct": 13.86,
+      "mismatch_rate_pct": 4.83
+    },
+    {
+      "bank_label": "Bank B",
+      "n": 20000,
+      "mean_score": 3.8407,
+      "mean_vader": 0.2803,
+      "low_star_share_pct": 26.27,
+      "mismatch_rate_pct": 8.04
+    },
+    {
+      "bank_label": "Bank C",
+      "n": 10746,
+      "mean_score": 4.0461,
+      "mean_vader": 0.3449,
+      "low_star_share_pct": 20.43,
+      "mismatch_rate_pct": 6.86
+    },
+    {
+      "bank_label": "Bank D",
+      "n": 5095,
+      "mean_score": 3.6542,
+      "mean_vader": 0.251,
+      "low_star_share_pct": 30.79,
+      "mismatch_rate_pct": 7.95
+    },
+    {
+      "bank_label": "Bank E",
+      "n": 18574,
+      "mean_score": 4.6292,
+      "mean_vader": 0.4546,
+      "low_star_share_pct": 6.39,
+      "mismatch_rate_pct": 3.74
+    }
+  ],
+  "runtime_seconds": 13.7
+}

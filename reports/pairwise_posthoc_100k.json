@@ -1,0 +1,102 @@
+[
+  {
+    "U": 149106886.0,
+    "z": -55.268,
+    "p_raw": 0.0,
+    "rank_biserial_r": -0.2545,
+    "pair": "Bank C vs Bank E",
+    "mean_diff": -0.8397,
+    "p_holm": 0.0,
+    "significant_005": true
+  },
+  {
+    "U": 149538640.0,
+    "z": -54.916,
+    "p_raw": 0.0,
+    "rank_biserial_r": -0.2523,
+    "pair": "Bank D vs Bank E",
+    "mean_diff": -0.8519,
+    "p_holm": 0.0,
+    "significant_005": true
+  },
+  {
+    "U": 155271947.5,
+    "z": -49.525,
+    "p_raw": 0.0,
+    "rank_biserial_r": -0.2236,
+    "pair": "Bank B vs Bank E",
+    "mean_diff": -0.7843,
+    "p_holm": 0.0,
+    "significant_005": true
+  },
+  {
+    "U": 233420910.0,
+    "z": 34.833,
+    "p_raw": 7.70622573846543e-266,
+    "rank_biserial_r": 0.1671,
+    "pair": "Bank A vs Bank C",
+    "mean_diff": 0.5444,
+    "p_holm": 5.394358016925801e-265,
+    "significant_005": true
+  },
+  {
+    "U": 233188859.0,
+    "z": 34.655,
+    "p_raw": 3.802722003150755e-263,
+    "rank_biserial_r": 0.1659,
+    "pair": "Bank A vs Bank D",
+    "mean_diff": 0.5566,
+    "p_holm": 2.2816332018904532e-262,
+    "significant_005": true
+  },
+  {
+    "U": 227690582.5,
+    "z": 29.322,
+    "p_raw": 5.433082624788654e-189,
+    "rank_biserial_r": 0.1385,
+    "pair": "Bank A vs Bank B",
+    "mean_diff": 0.4889,
+    "p_holm": 2.716541312394327e-188,
+    "significant_005": true
+  },
+  {
+    "U": 182553883.5,
+    "z": -21.179,
+    "p_raw": 1.4933539407669401e-99,
+    "rank_biserial_r": -0.0872,
+    "pair": "Bank A vs Bank E",
+    "mean_diff": -0.2953,
+    "p_holm": 5.9734157630677604e-99,
+    "significant_005": true
+  },
+  {
+    "U": 205089002.0,
+    "z": 5.065,
+    "p_raw": 4.0858501851169505e-07,
+    "rank_biserial_r": 0.0254,
+    "pair": "Bank B vs Bank D",
+    "mean_diff": 0.0676,
+    "p_holm": 1.2257550555350852e-06,
+    "significant_005": true
+  },
+  {
+    "U": 205036525.0,
+    "z": 5.005,
+    "p_raw": 5.588546618210176e-07,
+    "rank_biserial_r": 0.0252,
+    "pair": "Bank B vs Bank C",
+    "mean_diff": 0.0554,
+    "p_holm": 1.2257550555350852e-06,
+    "significant_005": true
+  },
+  {
+    "U": 200094341.0,
+    "z": 0.093,
+    "p_raw": 0.9260076117814078,
+    "rank_biserial_r": 0.0005,
+    "pair": "Bank C vs Bank D",
+    "mean_diff": 0.0122,
+    "p_holm": 0.9260076117814078,
+    "significant_005": false
+  }
+]

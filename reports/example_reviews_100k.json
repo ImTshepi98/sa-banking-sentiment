@@ -1,0 +1,29 @@
+{
+  "hidden_bug": {
+    "bank_label": "Bank A",
+    "score": 5,
+    "vader_compound": -0.991,
+    "review_month_ym": "2024-03",
+    "thumbs_up": 0,
+    "app_version": "7.8.0-50 (85)",
+    "text": "Bad service I used 120min but I didn't get help \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d"
+  },
+  "positive_low_star": {
+    "bank_label": "Bank B",
+    "score": 1,
+    "vader_compound": 0.976,
+    "review_month_ym": "2024-11",
+    "thumbs_up": 0,
+    "app_version": "3.4.2",
+    "text": "[bank] is the best bank. I have been so happy with there service always there to help. They also make one comfortable and relaxed around them. Thank you [bank] from your happy customer."
+  },
+  "clear_stability": {
+    "bank_label": "Bank B",
+    "score": 1,
+    "vader_compound": 0.67,
+    "review_month_ym": "2025-06",
+    "thumbs_up": 4358,
+    "app_version": "3.8.0",
+    "text": "\"bug fixes and performance improvements\" Care to elaborate?"
+  }
+}
