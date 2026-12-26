@@ -1,0 +1,16 @@
+score,text_sentiment,review_count
+1,Negative,8689
+1,Neutral,4768
+1,Positive,3245
+2,Negative,1474
+2,Neutral,959
+2,Positive,997
+3,Negative,1028
+3,Neutral,961
+3,Positive,1977
+4,Negative,623
+4,Neutral,1175
+4,Positive,6104
+5,Negative,1657
+5,Neutral,8012
+5,Positive,58331

@@ -1,0 +1,19 @@
+bank_label,in_overlap,direction,review_count
+Bank A,False,"High stars (4-5), Negative text",81
+Bank A,False,"Low stars (1-2), Positive text",131
+Bank A,True,"High stars (4-5), Negative text",275
+Bank A,True,"Low stars (1-2), Positive text",477
+Bank B,True,"High stars (4-5), Negative text",553
+Bank B,True,"Low stars (1-2), Positive text",1055
+Bank C,False,"High stars (4-5), Negative text",230
+Bank C,False,"Low stars (1-2), Positive text",648
+Bank C,True,"High stars (4-5), Negative text",237
+Bank C,True,"Low stars (1-2), Positive text",500
+Bank D,False,"High stars (4-5), Negative text",341
+Bank D,False,"Low stars (1-2), Positive text",848
+Bank D,True,"High stars (4-5), Negative text",112
+Bank D,True,"Low stars (1-2), Positive text",293
+Bank E,False,"High stars (4-5), Negative text",26
+Bank E,False,"Low stars (1-2), Positive text",20
+Bank E,True,"High stars (4-5), Negative text",425
+Bank E,True,"Low stars (1-2), Positive text",270

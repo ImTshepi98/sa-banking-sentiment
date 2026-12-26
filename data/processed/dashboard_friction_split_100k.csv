@@ -1,0 +1,91 @@
+bank_label,in_overlap,is_neg,friction_category,review_count
+Bank A,False,False,Cards & Security,53
+Bank A,False,False,Notifications & Marketing,22
+Bank A,False,False,Stability & Updates,98
+Bank A,False,False,UX & Complexity,180
+Bank A,False,False,Unclassified,3502
+Bank A,False,True,Cards & Security,70
+Bank A,False,True,Notifications & Marketing,34
+Bank A,False,True,Stability & Updates,149
+Bank A,False,True,UX & Complexity,37
+Bank A,False,True,Unclassified,279
+Bank A,True,False,Cards & Security,209
+Bank A,True,False,Notifications & Marketing,74
+Bank A,True,False,Stability & Updates,263
+Bank A,True,False,UX & Complexity,488
+Bank A,True,False,Unclassified,12383
+Bank A,True,True,Cards & Security,260
+Bank A,True,True,Notifications & Marketing,73
+Bank A,True,True,Stability & Updates,605
+Bank A,True,True,UX & Complexity,141
+Bank A,True,True,Unclassified,1080
+Bank B,True,False,Cards & Security,326
+Bank B,True,False,Notifications & Marketing,91
+Bank B,True,False,Stability & Updates,826
+Bank B,True,False,UX & Complexity,417
+Bank B,True,False,Unclassified,13087
+Bank B,True,True,Cards & Security,507
+Bank B,True,True,Notifications & Marketing,79
+Bank B,True,True,Stability & Updates,2237
+Bank B,True,True,UX & Complexity,115
+Bank B,True,True,Unclassified,2315
+Bank C,False,False,Cards & Security,191
+Bank C,False,False,Notifications & Marketing,49
+Bank C,False,False,Stability & Updates,303
+Bank C,False,False,UX & Complexity,292
+Bank C,False,False,Unclassified,5243
+Bank C,False,True,Cards & Security,593
+Bank C,False,True,Notifications & Marketing,100
+Bank C,False,True,Stability & Updates,1031
+Bank C,False,True,UX & Complexity,122
+Bank C,False,True,Unclassified,1330
+Bank C,True,False,Cards & Security,214
+Bank C,True,False,Notifications & Marketing,47
+Bank C,True,False,Stability & Updates,241
+Bank C,True,False,UX & Complexity,370
+Bank C,True,False,Unclassified,7679
+Bank C,True,True,Cards & Security,381
+Bank C,True,True,Notifications & Marketing,130
+Bank C,True,True,Stability & Updates,590
+Bank C,True,True,UX & Complexity,120
+Bank C,True,True,Unclassified,974
+Bank D,False,False,Cards & Security,251
+Bank D,False,False,Notifications & Marketing,94
+Bank D,False,False,Stability & Updates,490
+Bank D,False,False,UX & Complexity,623
+Bank D,False,False,Unclassified,9530
+Bank D,False,True,Cards & Security,411
+Bank D,False,True,Notifications & Marketing,119
+Bank D,False,True,Stability & Updates,1509
+Bank D,False,True,UX & Complexity,144
+Bank D,False,True,Unclassified,1734
+Bank D,True,False,Cards & Security,104
+Bank D,True,False,Notifications & Marketing,30
+Bank D,True,False,Stability & Updates,196
+Bank D,True,False,UX & Complexity,165
+Bank D,True,False,Unclassified,3031
+Bank D,True,True,Cards & Security,181
+Bank D,True,True,Notifications & Marketing,46
+Bank D,True,True,Stability & Updates,611
+Bank D,True,True,UX & Complexity,48
+Bank D,True,True,Unclassified,683
+Bank E,False,False,Cards & Security,25
+Bank E,False,False,Notifications & Marketing,13
+Bank E,False,False,Stability & Updates,34
+Bank E,False,False,UX & Complexity,108
+Bank E,False,False,Unclassified,1139
+Bank E,False,True,Cards & Security,11
+Bank E,False,True,Notifications & Marketing,1
+Bank E,False,True,Stability & Updates,47
+Bank E,False,True,UX & Complexity,1
+Bank E,False,True,Unclassified,47
+Bank E,True,False,Cards & Security,430
+Bank E,True,False,Notifications & Marketing,130
+Bank E,True,False,Stability & Updates,435
+Bank E,True,False,UX & Complexity,1535
+Bank E,True,False,Unclassified,14857
+Bank E,True,True,Cards & Security,138
+Bank E,True,True,Notifications & Marketing,39
+Bank E,True,True,Stability & Updates,439
+Bank E,True,True,UX & Complexity,41
+Bank E,True,True,Unclassified,530
