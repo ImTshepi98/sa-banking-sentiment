@@ -313,17 +313,18 @@ def style_fig(fig: go.Figure, height: int = 380, legend: bool = False) -> go.Fig
         showlegend=legend,
         hoverlabel=dict(bgcolor=NAVY, font_color=WHITE, font_size=13, bordercolor=NAVY),
     )
-   # Inside style_fig():
-fig.update_xaxes(fixedrange=True, ...)
-fig.update_yaxes(fixedrange=True, ...)
-
-# Inside show_chart():
-def show_chart(fig: go.Figure) -> None:
-    st.plotly_chart(fig, config={"displayModeBar": False, "scrollZoom": False}, **_CHART_KW)
-    return fig
-
-
-def bottom_legend(offset: float = -0.17) -> dict:
+fig.update_xaxes(
+        fixedrange=True,
+        showgrid=False, linecolor=BORDER,
+        tickfont=dict(color=NAVY, size=12.5),
+        title_font=dict(color=NAVY, size=12.5),
+    )
+    fig.update_yaxes(
+        fixedrange=True,
+        showgrid=True, gridcolor=GRID, zerolinecolor=BORDER, linecolor=BORDER,
+        tickfont=dict(color=NAVY, size=12.5),
+        title_font=dict(color=NAVY, size=12.5),
+    )
     return dict(orientation="h", yanchor="top", y=offset, xanchor="center", x=0.5, title=None)
 
 
